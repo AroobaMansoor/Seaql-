@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.vercel/
+.DS_Store
+Thumbs.db
+
+# Large local-only files. The portable Hybrid model and the RF baseline ARE committed (needed by streamlit_app.py).
+*.zip
+backend/models/hybrid/stack.joblib
+docs/screenshots_v5/
+docs/screenshots_v6/
+docs/screenshots_v7/
+docs/screenshots_v8/
